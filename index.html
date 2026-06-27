@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propuesta de Colaboración Tecnológica</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+              950: '#0f1d4a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-hero {
+      background: linear-gradient(135deg, #0f1d4a 0%, #1e3a8a 50%, #2563eb 100%);
+    }
+    .gradient-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    }
+    .gradient-cta {
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    }
+    .shadow-glow {
+      box-shadow: 0 0 40px rgba(37, 99, 235, 0.15);
+    }
+    .glass {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .comparison-highlight {
+      background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+      border-left: 4px solid #f59e0b;
+    }
+    .section-divider {
+      height: 4px;
+      background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- ========== HERO ========== -->
+  <header class="gradient-hero text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grid)"/>
+      </svg>
+    </div>
+    <div class="relative max-w-6xl mx-auto px-6 py-24 md:py-32">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-200 text-sm font-medium mb-6">
+        Propuesta Estratégica 2026
+      </span>
+      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+        Propuesta de<br>
+        <span class="text-blue-300">Colaboración Tecnológica</span>
+      </h1>
+      <p class="text-lg md:text-xl text-blue-100 max-w-2xl leading-relaxed">
+        Construir una plataforma tecnológica propia que permita centralizar la operación del negocio,
+        optimizar los procesos internos y acompañar el crecimiento de la empresa durante los próximos años.
+      </p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#vision" class="px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/20 rounded-lg font-medium transition-all">
+          Ver Visión
+        </a>
+        <a href="#modalidades" class="px-6 py-3 bg-white text-brand-950 rounded-lg font-semibold hover:bg-blue-50 transition-all shadow-lg">
+          Modalidades de Colaboración
+        </a>
+        <a href="#tco" class="px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/20 rounded-lg font-medium transition-all">
+          Costos
+        </a>
+      </div>
+    </div>
+    <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-gray-50 to-transparent"></div>
+  </header>
+
+  <!-- ========== ALCANCE GENERAL ========== -->
+  <section id="alcance" class="max-w-6xl mx-auto px-6 py-20">
+    <div class="text-center mb-14">
+      <span class="text-sm font-semibold text-brand-600 uppercase tracking-widest">Alcance del proyecto</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2 text-brand-950">Alcance general del proyecto</h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+        La plataforma estará diseñada para convertirse en el núcleo tecnológico de la empresa.
+      </p>
+      <div class="section-divider w-48 mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass rounded-xl p-6 shadow-glow">
+        <h3 class="font-bold text-brand-800 text-lg mb-4 flex items-center gap-2">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V5zm2 0v10h4V5H4zm6 0v10h4V5h-4z"/></svg>
+          Componentes principales
+        </h3>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Aplicación Android para repartidores</li>
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Panel administrativo</li>
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Backend moderno basado en API</li>
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Gestión de usuarios y repartidores</li>
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Gestión de pedidos</li>
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Seguimiento GPS en tiempo real</li>
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Asignación inteligente de pedidos</li>
+          <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Historial completo de operaciones</li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <div class="glass rounded-xl p-6 shadow-glow">
+          <h3 class="font-bold text-brand-800 text-lg mb-4 flex items-center gap-2">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a3 3 0 01-3 3H6a3 3 0 01-3-3V5zm2-3a1 1 0 011 1v1h4V3a1 1 0 011-1h-4zm8 1a1 1 0 10-2 0v7a1 1 0 102 0V5zm-2 8a1 1 0 10-2 0v1a1 1 0 102 0v-1zm2 2a1 1 0 10-2 0v1a1 1 0 102 0v-1z" clip-rule="evenodd"/></svg>
+            Capacidades avanzadas
+          </h3>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Historial completo de operaciones</li>
+            <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Dashboard de indicadores</li>
+            <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Infraestructura Docker</li>
+            <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Arquitectura preparada para crecer</li>
+            <li class="flex items-start gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Seguridad basada en OWASP</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PLAN DE DESARROLLO ========== -->
+  <section id="plan" class="bg-white py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <span class="text-sm font-semibold text-brand-600 uppercase tracking-widest">Hoja de ruta</span>
+        <h2 class="text-3xl md:text-4xl font-bold mt-2 text-brand-950">Plan de desarrollo</h2>
+        <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+          El proyecto se entrega en fases (MVPs), cada una con un objetivo claro y un coste independiente.
+          La inversión total del plan es de <strong>10,000 USD</strong>.
+        </p>
+        <div class="section-divider w-48 mx-auto mt-4"></div>
+      </div>
+
+      <!-- MVP 1 -->
+      <div class="mb-6 rounded-2xl border-2 border-gray-200 overflow-hidden hover:border-brand-300 transition-all shadow-lg">
+        <div class="bg-gradient-to-r from-brand-800 to-brand-900 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-blue-300 text-sm font-medium">MVP 1</span>
+            <h3 class="text-xl font-bold text-white">Plataforma Base + Tracking</h3>
+          </div>
+          <span class="text-2xl font-extrabold text-white">2,600 <span class="text-sm font-normal text-blue-200">USD</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <p class="text-gray-600 mb-6 text-lg"><strong>Objetivo:</strong> Disponer de una aplicación Android capaz de enviar la ubicación de los repartidores y un panel administrativo donde visualizar toda la información recibida.</p>
+          <div class="grid md:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Backend</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Base de datos</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>API</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Autenticación</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Usuarios</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Aplicación Android</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Servicio de ubicación en segundo plano</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Panel administrativo</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Tabla de coordenadas</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Docker</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Arquitectura inicial</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Seguridad básica</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MVP 2 -->
+      <div class="mb-6 rounded-2xl border-2 border-gray-200 overflow-hidden hover:border-brand-300 transition-all shadow-lg">
+        <div class="bg-gradient-to-r from-blue-600 to-blue-700 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-blue-200 text-sm font-medium">MVP 2</span>
+            <h3 class="text-xl font-bold text-white">Tracking en Tiempo Real</h3>
+          </div>
+          <span class="text-2xl font-extrabold text-white">1,800 <span class="text-sm font-normal text-blue-200">USD</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <div class="grid md:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>WebSockets</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Ubicación en tiempo real</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Visualización sobre mapa</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Estado online de repartidores</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Optimización del envío de coordenadas</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MVP 3 -->
+      <div class="mb-6 rounded-2xl border-2 border-gray-200 overflow-hidden hover:border-brand-300 transition-all shadow-lg">
+        <div class="bg-gradient-to-r from-teal-600 to-teal-700 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-teal-100 text-sm font-medium">MVP 3</span>
+            <h3 class="text-xl font-bold text-white">Gestión de Repartidores</h3>
+          </div>
+          <span class="text-2xl font-extrabold text-white">1,400 <span class="text-sm font-normal text-teal-100">USD</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <div class="grid md:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Administración de repartidores</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Disponibilidad</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Vehículos</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Estados</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Historial</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MVP 4 -->
+      <div class="mb-6 rounded-2xl border-2 border-gray-200 overflow-hidden hover:border-brand-300 transition-all shadow-lg">
+        <div class="bg-gradient-to-r from-indigo-600 to-indigo-700 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-indigo-200 text-sm font-medium">MVP 4</span>
+            <h3 class="text-xl font-bold text-white">Gestión de Pedidos</h3>
+          </div>
+          <span class="text-2xl font-extrabold text-white">2,000 <span class="text-sm font-normal text-indigo-200">USD</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <div class="grid md:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Creación de pedidos</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Flujo completo de estados</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Asignación manual</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Historial</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Integración con repartidores</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MVP 5 -->
+      <div class="mb-6 rounded-2xl border-2 border-gray-200 overflow-hidden hover:border-brand-300 transition-all shadow-lg">
+        <div class="bg-gradient-to-r from-purple-600 to-purple-700 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-purple-200 text-sm font-medium">MVP 5</span>
+            <h3 class="text-xl font-bold text-white">Asignación Inteligente</h3>
+          </div>
+          <span class="text-2xl font-extrabold text-white">1,000 <span class="text-sm font-normal text-purple-200">USD</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <div class="grid md:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Asignación automática</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Selección del repartidor más cercano</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Reasignaciones</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Base preparada para futuras optimizaciones con IA</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MVP 6 -->
+      <div class="mb-6 rounded-2xl border-2 border-gray-200 overflow-hidden hover:border-brand-300 transition-all shadow-lg">
+        <div class="bg-gradient-to-r from-green-600 to-green-700 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-green-200 text-sm font-medium">MVP 6</span>
+            <h3 class="text-xl font-bold text-white">Producción y Optimización</h3>
+          </div>
+          <span class="text-2xl font-extrabold text-white">1,200 <span class="text-sm font-normal text-green-200">USD</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <div class="grid md:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Dashboard</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Estadísticas</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Indicadores (KPIs)</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Optimización</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Seguridad avanzada</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Documentación técnica</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Preparación para producción</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VISIÓN ========== -->
+  <section id="vision" class="max-w-6xl mx-auto px-6 py-20">
+    <div class="text-center mb-14">
+      <span class="text-sm font-semibold text-brand-600 uppercase tracking-widest">Nuestra Visión</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2 text-brand-950">La tecnología como activo estratégico</h2>
+      <div class="section-divider w-48 mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 items-start">
+      <div class="prose prose-lg max-w-none">
+        <p class="text-gray-600 leading-relaxed text-lg">
+          La tecnología ha dejado de ser únicamente una herramienta de apoyo para convertirse en uno de los
+          <strong class="text-gray-800">activos más importantes</strong> dentro de cualquier empresa de logística y reparto.
+        </p>
+        <p class="text-gray-600 leading-relaxed mt-4">
+          El objetivo no es desarrollar simplemente una aplicación móvil o un panel administrativo, sino construir
+          una <strong class="text-brand-700">plataforma tecnológica propia</strong> que centralice la operación del negocio.
+        </p>
+        <p class="text-gray-600 leading-relaxed mt-4">
+          A diferencia de un desarrollo tradicional, donde el proyecto finaliza con la entrega del software,
+          esta propuesta plantea una <strong class="text-brand-700">visión de largo plazo</strong>.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="glass rounded-xl p-5 shadow-glow">
+          <div class="flex items-start gap-4">
+            <span class="flex-shrink-0 w-10 h-10 rounded-full bg-green-100 text-green-700 flex items-center justify-center font-bold">1</span>
+            <div>
+              <h4 class="font-semibold text-gray-900">Reducción del riesgo</h4>
+              <p class="text-sm text-gray-600 mt-1">Desarrollo mediante MVPs — entregas funcionales desde las primeras etapas</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-xl p-5 shadow-glow">
+          <div class="flex items-start gap-4">
+            <span class="flex-shrink-0 w-10 h-10 rounded-full bg-green-100 text-green-700 flex items-center justify-center font-bold">2</span>
+            <div>
+              <h4 class="font-semibold text-gray-900">Entregas frecuentes</h4>
+              <p class="text-sm text-gray-600 mt-1">Cada MVP es una versión completamente funcional del sistema</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-xl p-5 shadow-glow">
+          <div class="flex items-start gap-4">
+            <span class="flex-shrink-0 w-10 h-10 rounded-full bg-green-100 text-green-700 flex items-center justify-center font-bold">3</span>
+            <div>
+              <h4 class="font-semibold text-gray-900">Validación continua</h4>
+              <p class="text-sm text-gray-600 mt-1">Mejoras basadas en la experiencia real de uso</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-xl p-5 shadow-glow">
+          <div class="flex items-start gap-4">
+            <span class="flex-shrink-0 w-10 h-10 rounded-full bg-green-100 text-green-700 flex items-center justify-center font-bold">4</span>
+            <div>
+              <h4 class="font-semibold text-gray-900">Control de inversión</h4>
+              <p class="text-sm text-gray-600 mt-1">Evolución progresiva sin rehacer el sistema en el futuro</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MODALIDADES ========== -->
+  <section id="modalidades" class="bg-white py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <span class="text-sm font-semibold text-brand-600 uppercase tracking-widest">Elige tu camino</span>
+        <h2 class="text-3xl md:text-4xl font-bold mt-2 text-brand-950">Modalidades de Colaboración</h2>
+        <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+          Cada empresa tiene una estrategia diferente. Presentamos tres modalidades para adaptarnos a tu realidad.
+        </p>
+        <div class="section-divider w-48 mx-auto mt-4"></div>
+      </div>
+
+      <!-- Modalidad A -->
+      <div class="mb-12 rounded-2xl border-2 border-gray-200 overflow-hidden hover:border-brand-300 transition-all shadow-lg hover:shadow-xl">
+        <div class="bg-gradient-to-r from-gray-800 to-gray-700 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-gray-300 text-sm font-medium">Modalidad</span>
+            <h3 class="text-xl font-bold text-white">A — Adquisición del Activo Tecnológico</h3>
+          </div>
+          <span class="text-3xl font-extrabold text-white">$8,000</span>
+        </div>
+        <div class="p-6 md:p-8">
+          <p class="text-gray-600 mb-6 text-lg">
+            Orientada a empresas que desean obtener la <strong>propiedad completa</strong> del software.
+            Una vez completados los pagos, se entrega el código fuente, documentación y todos los elementos para
+            continuar la evolución del sistema con el equipo que se considere oportuno.
+          </p>
+          <div class="grid md:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Desarrollo completo de la plataforma</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Backend y API</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Aplicación Android</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Panel administrativo</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Base de datos y arquitectura</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Infraestructura Docker</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Documentación técnica</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Entrega del código fuente</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Despliegue en producción</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Capacitación básica del sistema</div>
+          </div>
+          <div class="mt-6 p-4 bg-amber-50 border border-amber-200 rounded-lg">
+            <p class="text-amber-800 text-sm">
+              <strong>Justificación:</strong> El coste incluye la cesión del activo tecnológico.
+              La organización obtiene plena independencia para evolucionar el sistema con cualquier proveedor.
+              No adquiere solo una aplicación — adquiere una plataforma propia.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modalidad B -->
+      <div class="mb-12 rounded-2xl border-2 border-brand-300 overflow-hidden shadow-xl shadow-brand-100">
+        <div class="bg-gradient-to-r from-brand-600 to-brand-700 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-blue-200 text-sm font-medium">Modalidad</span>
+            <h3 class="text-xl font-bold text-white">B — Desarrollo + Dirección Tecnológica Externa</h3>
+          </div>
+          <span class="text-3xl font-extrabold text-white">$5,000<span class="text-sm font-normal text-blue-200"> + $500–700/mes</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <p class="text-gray-600 mb-6 text-lg">
+            Combina el desarrollo inicial con un <strong>acompañamiento tecnológico continuo</strong>.
+            La tecnología evolua constantemente y el negocio también. Se cuenta con un responsable tecnológico
+            sin asumir los costes de un CTO a tiempo completo.
+          </p>
+          <div class="grid md:grid-cols-2 gap-3 mb-6">
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Todo lo incluido en Modalidad A</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Corrección de incidencias</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Mantenimiento evolutivo</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Actualizaciones de seguridad</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Optimización del rendimiento</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Supervisión de infraestructura</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Revisión de copias de seguridad</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Asesoramiento técnico continuo</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Definición del roadmap tecnológico</div>
+            <div class="flex items-center gap-3 text-gray-700"><svg class="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>Recomendaciones de infraestructura</div>
+          </div>
+          <div class="p-4 bg-blue-50 border border-blue-200 rounded-lg">
+            <p class="text-blue-800 text-sm">
+              <strong>Compromiso:</strong> Renovable cada mes. Sin participación societaria.
+              La empresa mantiene el control total de las decisiones estratégicas.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modalidad C -->
+      <div class="rounded-2xl border-2 border-amber-400 overflow-hidden shadow-xl shadow-amber-100">
+        <div class="bg-gradient-to-r from-amber-500 to-orange-500 px-6 py-4 flex items-center justify-between">
+          <div>
+            <span class="text-amber-100 text-sm font-medium">⭐ Recomendada</span>
+            <h3 class="text-xl font-bold text-white">C — Socio Tecnológico / CTO Fundador</h3>
+          </div>
+          <span class="text-3xl font-extrabold text-white">$5,000<span class="text-sm font-normal text-amber-100"> + $400–500/mes + 10–15%</span></span>
+        </div>
+        <div class="p-6 md:p-8">
+          <p class="text-gray-600 mb-4 text-lg">
+            La propuesta va mucho más allá del desarrollo del software. Se asume la responsabilidad de
+            <strong>liderar la estrategia tecnológica</strong> de la empresa, definir la arquitectura,
+            garantizar la calidad del producto, optimizar costes, incorporar nuevas tecnologías y
+            acompañar el crecimiento del negocio a largo plazo.
+          </p>
+          <p class="text-gray-700 font-medium text-base mb-6">
+            "Si la empresa crece, la plataforma también crece. Si la plataforma mejora, la empresa gana eficiencia.
+            La tecnología deja de ser un servicio contratado para convertirse en una ventaja competitiva."
+          </p>
+
+          <div class="grid md:grid-cols-3 gap-4 mb-6">
+            <div class="bg-gradient-to-br from-brand-50 to-brand-100 rounded-xl p-5 border border-brand-200">
+              <h4 class="font-bold text-brand-800 mb-3 flex items-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/><path fill-rule="evenodd" d="M.056 10.075a1 1 0 01-.054-.975C1.89 5.58 6.212 2 11 2h2c4.788 0 9.11 3.58 10.994 8.1a1 1 0 01-.054.975A9.003 9.003 0 0114.605 18H11a3 3 0 01-3-3h-.5a3 3 0 01-3-3H.056z" clip-rule="evenodd"/></svg>
+                Participa en
+              </h4>
+              <ul class="space-y-2 text-sm text-gray-700">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Estrategia empresarial</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Roadmap del producto</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Automatización de procesos</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Inteligencia Artificial</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Optimización logística</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Reducción de costes</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Escalabilidad y nuevos servicios</li>
+              </ul>
+            </div>
+
+            <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-5 border border-green-200">
+              <h4 class="font-bold text-green-800 mb-3 flex items-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M12 7a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0V9.414l-4.293 4.293a1 1 0 01-1.414 0L3 7.121a1 1 0 011.414-1.414L7.5 8.086l3.543-3.543a1 1 0 011.414 0L17 7.586V7z" clip-rule="evenodd"/><path fill-rule="evenodd" d="M12 3a1 1 0 00-1 1v5.586a1 1 0 01-.293.707l-4.999 5A1 1 0 005 15v-3a1 1 0 00-.293-.707l5-5a1 1 0 01.293-.707V4a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+                Tu trabajo es
+              </h4>
+              <ul class="space-y-2 text-sm text-gray-700">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>Proponer ahorros operativos</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>Implementar IA para reducir tiempos</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>Proponer nuevas aplicaciones</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>Diseñar facturación y nuevos módulos</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>Preparar arquitectura para expansión</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span><strong>No esperar órdenes — proponer</strong></li>
+              </ul>
+            </div>
+
+            <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-5 border border-purple-200">
+              <h4 class="font-bold text-purple-800 mb-3 flex items-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.44l1.172-1.268a4 4 0 015.656 0L18 10.086l-1.268 1.172a4 4 0 010 5.656l-1.268 1.172a4 4 0 01-5.656 0L10 13.564l-1.172 1.268a4 4 0 01-5.656 0L2 13.564l1.268-1.172a4 4 0 010-5.656z" clip-rule="evenodd"/></svg>
+                Diferencia clave
+              </h4>
+              <div class="space-y-3 text-sm">
+                <div class="bg-white/60 rounded-lg p-3">
+                  <p class="font-semibold text-gray-800">Modalidad B</p>
+                  <p class="text-gray-600 mt-1">El cliente dice: <em>"Necesitamos esta funcionalidad"</em></p>
+                  <p class="text-gray-600">Tú la desarrollas.</p>
+                </div>
+                <div class="bg-white/60 rounded-lg p-3">
+                  <p class="font-semibold text-gray-800">Modalidad C</p>
+                  <p class="text-gray-600 mt-1">Tú dices: <em>"He analizado la operación. Creo que podemos ahorrar un 15%."</em></p>
+                  <p class="text-gray-600">Eso es un CTO.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 mb-4">
+            <p class="text-amber-800 text-sm">
+              <strong>¿Por qué salario + participación?</strong> La participación refleja el compromiso a largo plazo.
+              El salario cubre la dedicación profesional. Si la empresa gana, tú ganas.
+              Ambos apuestan por el negocio.
+            </p>
+          </div>
+
+          <div class="bg-white border border-gray-200 rounded-lg p-4">
+            <p class="text-gray-800 text-sm font-medium mb-2">Compromiso</p>
+            <p class="text-gray-600 text-sm">
+              3–5 años con vesting (4 años). No es un servicio — es una colaboración estratégica.
+            </p>
+            <p class="text-gray-700 text-sm font-semibold mt-2">
+              "La Modalidad C no constituye un servicio comercial estándar. Es una propuesta de colaboración
+              estratégica reservada para empresas que desean incorporar un responsable tecnológico como parte
+              de su proyecto empresarial."
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMPARACIÓN B vs C ========== -->
+  <section class="bg-gray-100 py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <span class="text-sm font-semibold text-brand-600 uppercase tracking-widest">Comparativa</span>
+        <h2 class="text-3xl md:text-4xl font-bold mt-2 text-brand-950">Modalidad B vs Modalidad C</h2>
+        <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+          La diferencia no es el porcentaje — es el nivel de implicación y responsabilidad.
+        </p>
+        <div class="section-divider w-48 mx-auto mt-4"></div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse rounded-xl text-left">
+          <thead>
+            <tr>
+              <th class="bg-brand-900 text-white px-6 py-4 text-sm font-semibold rounded-tl-xl">Aspecto</th>
+              <th class="bg-gray-200 text-gray-700 px-6 py-4 text-sm font-semibold">B — Dirección Tecnológica</th>
+              <th class="bg-amber-500 text-white px-6 py-4 text-sm font-semibold rounded-tr-xl">C — Socio Tecnológico</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Rol</td>
+              <td class="px-6 py-4 text-gray-600">Proveedor especializado</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">Responsable del negocio</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Disparador</td>
+              <td class="px-6 py-4 text-gray-600">El cliente pide → tú ejecutas</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">Tú analizas → tú propones</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Responsabilidad</td>
+              <td class="px-6 py-4 text-gray-600">Tecnología y software</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">Tecnología + estrategia + eficiencia</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Alcance</td>
+              <td class="px-6 py-4 text-gray-600">Lo que está en el contrato</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">Lo que el negocio necesita</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Relación</td>
+              <td class="px-6 py-4 text-gray-600">Proveedor → Cliente</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">Socio → Socios</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Compromiso</td>
+              <td class="px-6 py-4 text-gray-600">Renovable cada mes</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">3–5 años con vesting</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Desarrollo inicial</td>
+              <td class="px-6 py-4 text-gray-600">$5,000 USD</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">$5,000 USD</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Mensual</td>
+              <td class="px-6 py-4 text-gray-600">$500–$700 USD</td>
+              <td class="px-6 py-4 text-gray-600 bg-amber-50">$400–$500 USD</td>
+            </tr>
+            <tr class="bg-white">
+              <td class="px-6 py-4 font-semibold text-gray-800">Participación</td>
+              <td class="px-6 py-4 text-gray-400">Sin participación</td>
+              <td class="px-6 py-4 font-bold text-amber-700 bg-amber-50">10–15% con vesting 4 años</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TCO ========== -->
+  <section id="tco" class="max-w-6xl mx-auto px-6 py-20">
+    <div class="text-center mb-14">
+      <span class="text-sm font-semibold text-brand-600 uppercase tracking-widest">Costos Operativos</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2 text-brand-950">Coste Total de Propiedad (TCO)</h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+        Uno de los errores más habituales es considerar únicamente el coste de desarrollo.
+        Analicemos el coste real de operar y evolucionar la plataforma.
+      </p>
+      <div class="section-divider w-48 mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Infraestructura -->
+      <div class="rounded-2xl border border-gray-200 overflow-hidden shadow-lg">
+        <div class="bg-gradient-to-r from-gray-700 to-gray-800 px-6 py-4">
+          <h3 class="text-lg font-bold text-white flex items-center gap-2">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V5zm4-3a1 1 0 00-1 1v7a1 1 0 001 1h8a1 1 0 001-1V3a1 1 0 00-1-1H6z"/></svg>
+            Infraestructura Estimada
+          </h3>
+        </div>
+        <div class="p-6">
+          <div class="space-y-3">
+            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+              <span class="text-gray-600">Servidor VPS</span>
+              <span class="font-semibold text-gray-800">$30 / mes</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+              <span class="text-gray-600">Copias de seguridad automáticas</span>
+              <span class="font-semibold text-gray-800">$5 / mes</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+              <span class="text-gray-600">Dominio (prorrateado)</span>
+              <span class="font-semibold text-gray-800">$1 / mes</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+              <span class="text-gray-600">Monitorización y alertas</span>
+              <span class="font-semibold text-gray-800">$4 / mes</span>
+            </div>
+            <div class="flex justify-between items-center py-3 bg-brand-50 rounded-lg px-4 mt-4">
+              <span class="font-bold text-brand-800">Total estimado</span>
+              <span class="font-extrabold text-brand-700 text-xl">$40 / mes</span>
+            </div>
+          </div>
+          <div class="mt-4 text-center">
+            <span class="inline-block bg-brand-100 text-brand-700 font-bold px-4 py-2 rounded-full text-sm">
+              $480 USD anuales
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mantenimiento Evolutivo -->
+      <div class="rounded-2xl border border-gray-200 overflow-hidden shadow-lg">
+        <div class="bg-gradient-to-r from-brand-600 to-brand-700 px-6 py-4">
+          <h3 class="text-lg font-bold text-white flex items-center gap-2">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M11.49 3.17c-.38-1.57-3.09-1.57-3.48 0L6.9 7.406l-3.767.547c-1.54.223-2.165 1.93-1.01 2.915l2.773 2.683-.637 3.808c-.264 1.576 1.608 2.675 2.91 1.863l3.34-1.972 3.34 1.972c1.303.812 3.176-.287 2.91-1.863l-.637-3.808 2.773-2.683c1.155-.985.53-2.692-1.01-2.915l-3.767-.547-1.098-4.234zM5.763 14.91l-.58-3.466a1 1 0 01.332-.913l2.576-2.576a1 1 0 01.913-.332l3.466.58a1 1 0 01.838.838l-.58 3.466a1 1 0 01-.332.913l-2.576 2.576a1 1 0 01-.913.332l-3.466-.58a1 1 0 01-.838-.838z" clip-rule="evenodd"/></svg>
+            Mantenimiento Evolutivo
+          </h3>
+        </div>
+        <div class="p-6">
+          <p class="text-gray-600 mb-4 text-sm">
+            El mantenimiento no es solo corrección de errores. Es la evolución continua para adaptarse a
+            nuevas necesidades del negocio, cambios tecnológicos y mejoras operativas.
+          </p>
+          <div class="space-y-2">
+            <div class="flex items-center gap-3 text-sm text-gray-700"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Corrección de incidencias</div>
+            <div class="flex items-center gap-3 text-sm text-gray-700"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Mejoras funcionales menores</div>
+            <div class="flex items-center gap-3 text-sm text-gray-700"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Actualizaciones de seguridad</div>
+            <div class="flex items-center gap-3 text-sm text-gray-700"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Optimización del rendimiento</div>
+            <div class="flex items-center gap-3 text-sm text-gray-700"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Supervisión de servidores y backups</div>
+            <div class="flex items-center gap-3 text-sm text-gray-700"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 4.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 10.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Soporte técnico y recomendaciones</div>
+          </div>
+          <div class="mt-5 bg-brand-50 rounded-lg p-4 text-center">
+            <p class="text-sm text-gray-600">Inversión recomendada</p>
+            <p class="text-3xl font-extrabold text-brand-700">$500–$700 <span class="text-base font-normal text-gray-500">/mes</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 p-5 bg-green-50 border border-green-200 rounded-xl">
+      <p class="text-green-800 text-sm">
+        <strong>Arquitectura escalable:</strong> Diseñada para crecer progresivamente, incrementando recursos únicamente
+        cuando el volumen de operaciones lo requiera. Esto evita inversiones innecesarias durante las primeras fases.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== ROI ========== -->
+  <section class="gradient-hero text-white py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <span class="text-sm font-semibold text-blue-300 uppercase tracking-widest">Retorno de Inversión</span>
+        <h2 class="text-3xl md:text-4xl font-bold mt-2">¿Por qué invertir en una plataforma propia?</h2>
+        <div class="section-divider w-48 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="glass rounded-xl p-6 hover:bg-white/15 transition-all">
+          <div class="w-12 h-12 rounded-full bg-green-400/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.708-8.296a1 1 0 11-1.416 1.416L8.91 12.7a2 2 0 01-2.83-2.83l4.294-4.293a1 1 0 011.416 1.416L8.91 10.293a1 1 0 00-.002 1.414l4.294-4.293z" clip-rule="evenodd"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Menor dependencia de terceros</h4>
+          <p class="text-blue-100 text-sm">Control total sobre tu tecnología sin depender de plataformas externas ni sus cambios de precio o políticas.</p>
+        </div>
+
+        <div class="glass rounded-xl p-6 hover:bg-white/15 transition-all">
+          <div class="w-12 h-12 rounded-full bg-blue-400/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 2.066A7.954 7.954 0 0010 4c1.808 0 3.446.636 4.747 1.683C10.698 7.177 8.48 8.91 6.76 10.467 4.193 12.746 2 15.406 2 16a1 1 0 11-2 0c0-1.57 2.845-5.07 5.877-7.78C3.67 6.967 1.768 4.498 1.066 2.734A7.948 7.948 0 005.05 2.066zm9.9 1.668A7.954 7.954 0 0010 12c-1.808 0-3.446-.636-4.747-1.683 1.049 1.49 2.267 2.224 3.987 3.78 2.567 2.285 4.76 4.945 4.76 5.5a1 1 0 11-2 0c0-.57-2.845-4.07-5.877-6.78C12.33 13.033 14.232 10.562 14.934 8.802A7.948 7.948 0 0014.95 13.734a7.954 7.954 0 013.95-9.998z" clip-rule="evenodd"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Control total sobre los datos</h4>
+          <p class="text-blue-100 text-sm">Tus datos son tu patrimonio. Mantén el control absoluto de la información de tu negocio.</p>
+        </div>
+
+        <div class="glass rounded-xl p-6 hover:bg-white/15 transition-all">
+          <div class="w-12 h-12 rounded-full bg-purple-400/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-purple-400" fill="currentColor" viewBox="0 0 20 20"><path d="M5.5 16a3.5 3.5 0 013.163-2.156c.528.113 1.072.256 1.339.373L9.5 11l-2.5-2.5a3.5 3.5 0 01-1.5 6.5zM14.5 4a3.5 3.5 0 011.5 6.5L13.5 13l2.5-2.5a3.5 3.5 0 01-1.5-6.5z"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Procesos adaptados a la empresa</h4>
+          <p class="text-blue-100 text-sm">No adaptes tu negocio a una herramienta — adapta la herramienta a tu negocio.</p>
+        </div>
+
+        <div class="glass rounded-xl p-6 hover:bg-white/15 transition-all">
+          <div class="w-12 h-12 rounded-full bg-amber-400/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M3.172 5.172a4 4 0 015.656 0L10 6.44l1.172-1.268a4 4 0 015.656 0L18 10.086l-1.268 1.172a4 4 0 010 5.656l-1.268 1.172a4 4 0 01-5.656 0L10 13.564l-1.172 1.268a4 4 0 01-5.656 0L2 13.564l1.268-1.172a4 4 0 010-5.656z" clip-rule="evenodd"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">IA y automatizaciones</h4>
+          <p class="text-blue-100 text-sm">Arquitectura preparada para incorporar inteligencia artificial y automatizar procesos operativos.</p>
+        </div>
+
+        <div class="glass rounded-xl p-6 hover:bg-white/15 transition-all">
+          <div class="w-12 h-12 rounded-full bg-red-400/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-red-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M12 7a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0V9.414l-4.293 4.293a1 1 0 01-1.414 0L3 7.121a1 1 0 011.414-1.414L7.5 8.086l3.543-3.543a1 1 0 011.414 0L17 7.586V7z" clip-rule="evenodd"/><path fill-rule="evenodd" d="M12 3a1 1 0 00-1 1v5.586a1 1 0 01-.293.707l-4.999 5A1 1 0 005 15v-3a1 1 0 00-.293-.707l5-5a1 1 0 01.293-.707V4a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Reducción de tiempos operativos</h4>
+          <p class="text-blue-100 text-sm">Optimización de procesos que se traduce directamente en ahorro de tiempo y dinero.</p>
+        </div>
+
+        <div class="glass rounded-xl p-6 hover:bg-white/15 transition-all">
+          <div class="w-12 h-12 rounded-full bg-green-400/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M12 1.75a.75.75 0 01.75.75v12.5H15a.75.75 0 010 1.5H4.75a.75.75 0 010-1.5h6.5V2.5a.75.75 0 01.75-.75z" clip-rule="evenodd"/><path fill-rule="evenodd" d="M3.235 4.214a.75.75 0 01.53-.214h12.46a.75.75 0 01.53.214l.001.002a.75.75 0 01-.001 1.052l-6.237 6.237a.75.75 0 01-1.06 0L3.22 5.266a.75.75 0 01.001-1.052l.001-.001z" clip-rule="evenodd"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Escalabilidad sin cambiar de plataforma</h4>
+          <p class="text-blue-100 text-sm">Crece sin necesidad de migrar o cambiar de proveedor cuando tu operación se amplía.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <div class="inline-block glass rounded-xl px-8 py-6">
+          <p class="text-blue-100 text-sm mb-2">Incremento del valor de la empresa</p>
+          <p class="text-2xl md:text-3xl font-extrabold">
+            Poseer un <span class="text-green-400">activo tecnológico propio</span> incrementa el valor de la empresa
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p class="text-gray-300 font-medium text-lg mb-2">Propuesta de Colaboración Tecnológica</p>
+      <p class="text-sm">Construyendo juntos la plataforma que impulsará el crecimiento de tu negocio.</p>
+      <div class="mt-6 pt-6 border-t border-gray-800">
+        <p class="text-xs text-gray-600">Documento confidencial — Propuesta estratégica 2026</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
